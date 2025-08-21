@@ -1,5 +1,7 @@
 # 🚗 Car Price Prediction Project
 
+<img width="885" height="588" alt="image" src="https://github.com/user-attachments/assets/04969d87-c5c2-4709-b305-8967c7d7edac" />
+
 A machine learning project that predicts car prices using various features like mileage, age, fuel type, and more. This project uses multiple regression techniques and provides both a Jupyter notebook for analysis and a Streamlit web interface for easy predictions.
 
 ## 📊 Features
